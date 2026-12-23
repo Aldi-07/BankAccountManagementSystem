@@ -20,7 +20,7 @@ public class BankAccount {
       this.balance = balance;
     }
   }
-  public int getAccountid() {
+  public int getAccountId() {
     return accountId;
   }
   public String getOwnerName() {
@@ -30,7 +30,7 @@ public class BankAccount {
     return balance;
   }
   public double getWithdrawalLimit() {
-    return withDrawalLimit;
+    return withdrawalLimit;
   }
 
   public void setOwnerName(String value) {
@@ -45,7 +45,7 @@ public class BankAccount {
     }
   }
 
-  private boolean isvalidAmount(double amount) {
+  private boolean isValidAmount(double amount) {
     return amount > 0 && Double.isFinite(amount);
   }
 
@@ -66,7 +66,7 @@ public class BankAccount {
   }
 
   @Override
-  public string toString() {
+  public String toString() {
     return "ID: " + accountId
       + ", Name: " + ownerName
       + ", Balance: " + balance
