@@ -33,3 +33,32 @@ Account used: `ID: 2` (`Sample B`, initial balance `10000.0`, withdrawal limit `
 | 8 | Check balance, ID `999` | Not found message | `Object not found.` | PASS |
 | 9 | Exit (`0`) | Clean exit (`code 0`) | `Exiting...` (`exit code 0`) | PASS |
 
+classDiagram
+    class BankAccount {
+        -static int idGenerator
+        -int accountId
+        -String ownerName
+        -double balance
+        -double withdrawalLimit
+        +BankAccount()
+        +BankAccount(ownerName: String, balance: double, withdrawalLimit: double)
+        +getAccountId() int
+        +getOwnerName() String
+        +setOwnerName(ownerName: String) void
+        +getBalance() double
+        +getWithdrawalLimit() double
+        +setWithdrawalLimit(withdrawalLimit: double) void
+        +deposit(amount: double) boolean
+        +withdraw(amount: double) boolean
+        -isValidAmount(amount: double) boolean
+        +toString() String
+    }
+
+    class Main {
+        +main(args: String[]) void
+        -findById(items: BankAccount[], scanner: Scanner) BankAccount
+    }
+
+    Main ..> BankAccount : creates / uses
+
+
