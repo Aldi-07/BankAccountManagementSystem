@@ -85,6 +85,7 @@ public class Main {
                     if (selected == null) {
                         break;
                     }
+                    System.out.println("Owner: " + selected.getOwnerName());
                     System.out.println("Current balance: " + selected.getBalance());
                     break;
                 }
